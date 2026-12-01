@@ -1,0 +1,102 @@
+[
+  {
+    "id": "6synyptarih",
+    "version": "8584b7b5b6e1",
+    "grade": 6,
+    "title": "Қазақстан тарихы",
+    "edition": "Атамұра · 2018",
+    "pages": 240,
+    "ratio": 0.7802684907755733,
+    "bytes": 22630013
+  },
+  {
+    "id": "7synyptarih",
+    "version": "1a5b98c23d0d",
+    "grade": 7,
+    "title": "Қазақстан тарихы · 7(6)-сынып",
+    "edition": "Атамұра · 2017",
+    "pages": 240,
+    "ratio": 0.7013954246556804,
+    "bytes": 23429075
+  },
+  {
+    "id": "8synyptarih3",
+    "version": "1b9eae9c6442",
+    "grade": 8,
+    "title": "Қазақстан тарихы · XVIII–XIX ғасырлар",
+    "edition": "Атамұра · 2018",
+    "pages": 208,
+    "ratio": 0.7802684907755733,
+    "bytes": 21278715
+  },
+  {
+    "id": "8synyptarih2",
+    "version": "d247457f1196",
+    "grade": 8,
+    "title": "Қазақстан тарихы · XVIII–XIX ғасырлар",
+    "edition": "Мектеп · 2018",
+    "pages": 193,
+    "ratio": 0.7070709950231028,
+    "bytes": 23185326
+  },
+  {
+    "id": "8synyptarih1",
+    "version": "05b5b4569cd1",
+    "grade": 8,
+    "title": "Қазақстан тарихы",
+    "edition": "Атамұра · 2018",
+    "pages": 192,
+    "ratio": 0.7727272727272727,
+    "bytes": 36620653
+  },
+  {
+    "id": "8synyptarih",
+    "version": "a1e518937954",
+    "grade": 8,
+    "title": "Қазақстан тарихы · 1900–1945 жылдар",
+    "edition": "Мектеп · 2025",
+    "pages": 252,
+    "ratio": 0.6703582577672067,
+    "bytes": 50433705
+  },
+  {
+    "id": "9synyptarih",
+    "version": "781ee4877b16",
+    "grade": 9,
+    "title": "Қазақстан тарихы · 1946 жылдан бүгінге дейін",
+    "edition": "Мектеп · 2019",
+    "pages": 257,
+    "ratio": 0.7727272727272727,
+    "bytes": 24381680
+  },
+  {
+    "id": "10synyptarih",
+    "version": "de6f9c65113c",
+    "grade": 10,
+    "title": "Қазақстан тарихы",
+    "edition": "Мектеп · 2019",
+    "pages": 257,
+    "ratio": 0.7085624509033779,
+    "bytes": 69306423
+  },
+  {
+    "id": "11synyptarih1",
+    "version": "1896794d8d2b",
+    "grade": 11,
+    "title": "Қазақстан тарихы · 1-бөлім",
+    "edition": "Атамұра · 2020",
+    "pages": 165,
+    "ratio": 0.701215552292749,
+    "bytes": 33711302
+  },
+  {
+    "id": "11synyptarih",
+    "version": "4aa14f5a23e1",
+    "grade": 11,
+    "title": "Қазақстан тарихы · 2-бөлім",
+    "edition": "Атамұра · 2020",
+    "pages": 165,
+    "ratio": 0.701215552292749,
+    "bytes": 44458490
+  }
+]

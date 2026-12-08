@@ -98,5 +98,179 @@
     "pages": 165,
     "ratio": 0.701215552292749,
     "bytes": 44458490
+  },
+  {
+    "id": "python-learning-kz",
+    "subject": "Информатика",
+    "title": "Python бағдарламалау",
+    "edition": "Мағжан Қайранбай · үйренуге арналған нұсқаулық",
+    "version": "518e871d9dde",
+    "pages": 130,
+    "ratio": 0.7074910820451843,
+    "bytes": 4981998
+  },
+  {
+    "id": "informatics-ent-lala",
+    "subject": "Информатика",
+    "title": "Информатика · ҰБТ оқулығы",
+    "edition": "Lala Books · А. Жуманазаров, А. Букбанова",
+    "version": "3fa82f75b4bf",
+    "pages": 418,
+    "ratio": 0.7071428571428572,
+    "bytes": 300262831
+  },
+  {
+    "id": "informatics-11-educon-1",
+    "subject": "Информатика",
+    "grade": 11,
+    "title": "Информатика · 1-кітап",
+    "edition": "EDUCON · орыс тілінде",
+    "version": "1f9d5e8337fe",
+    "pages": 155,
+    "ratio": 0.7172979201529913,
+    "bytes": 12930590
+  },
+  {
+    "id": "informatics-11-educon-2",
+    "subject": "Информатика",
+    "grade": 11,
+    "title": "Информатика · 2-кітап",
+    "edition": "EDUCON · қазақ тілінде",
+    "version": "9390763f934f",
+    "pages": 175,
+    "ratio": 0.7072907806137423,
+    "bytes": 16137210
+  },
+  {
+    "id": "informatics-base-sala",
+    "subject": "Информатика",
+    "title": "Информатика · База Сала",
+    "edition": "Негізгі ұғымдар мен анықтамалар",
+    "version": "3563fdce7e10",
+    "pages": 24,
+    "ratio": 1.7777777777777777,
+    "bytes": 6368139
+  },
+  {
+    "id": "informatics-topic-map",
+    "subject": "Информатика",
+    "title": "Информатика · тақырыптар картасы",
+    "edition": "Оқулықтардағы тақырыптар мен беттер кестесі",
+    "version": "772db7d798c3",
+    "pages": 1,
+    "ratio": 0.8078641644325291,
+    "bytes": 211400
+  },
+  {
+    "id": "math-literacy-11-educon-3",
+    "subject": "Математикалық сауаттылық",
+    "grade": 11,
+    "title": "Математикалық сауаттылық · 3-кітап",
+    "edition": "EDUCON · 2016",
+    "version": "dc561c9dbb47",
+    "pages": 48,
+    "ratio": 0.6909091108393837,
+    "bytes": 2559191
+  },
+  {
+    "id": "math-literacy-formulas-aida",
+    "subject": "Математикалық сауаттылық",
+    "title": "Математикалық сауаттылық · формулалар",
+    "edition": "Аида Жиенбай · формулалар мен анықтамалар",
+    "version": "b4c1eb39ead4",
+    "pages": 3,
+    "ratio": 0.6878306878306878,
+    "bytes": 995100
+  },
+  {
+    "id": "math-literacy-combinatorics-aida",
+    "subject": "Математикалық сауаттылық",
+    "title": "Комбинаторика",
+    "edition": "Аида Жиенбай · математикалық сауаттылық",
+    "version": "14499fd384b1",
+    "pages": 2,
+    "ratio": 0.6929935766917564,
+    "bytes": 1389531
+  },
+  {
+    "id": "math-concentration-aida",
+    "subject": "Математикалық сауаттылық",
+    "title": "Концентрация",
+    "edition": "Аида Жиенбай · ҰБТ чек-листі",
+    "version": "c9956b573c4f",
+    "pages": 5,
+    "ratio": 0.7070706814401717,
+    "bytes": 634349
+  },
+  {
+    "id": "math-proportion",
+    "subject": "Математикалық сауаттылық",
+    "title": "Пропорция",
+    "edition": "Анықтамалық",
+    "version": "fc2192099ca6",
+    "pages": 4,
+    "ratio": 0.7070347284060552,
+    "bytes": 528489
+  },
+  {
+    "id": "math-red-book-1",
+    "subject": "Математика",
+    "gradeLabel": "3–12-сынып",
+    "title": "Математика · Қызыл кітап",
+    "edition": "1-кітап · 12 000+ есеп",
+    "version": "ea6a603806bf",
+    "pages": 157,
+    "ratio": 1.412751677852349,
+    "bytes": 60189925
+  },
+  {
+    "id": "math-formulas-aida",
+    "subject": "Математика",
+    "title": "Математикадан қысқаша анықтамалық",
+    "edition": "Аида Жиенбай · формулалар",
+    "version": "43fae51cda17",
+    "pages": 28,
+    "ratio": 0.7066508313539193,
+    "bytes": 26992124
+  },
+  {
+    "id": "math-geometry-formulas",
+    "subject": "Математика",
+    "title": "Геометрия · барлық формулалар",
+    "edition": "Формулалар жинағы",
+    "version": "855ff4436ddf",
+    "pages": 19,
+    "ratio": 0.7066508313539193,
+    "bytes": 2733346
+  },
+  {
+    "id": "math-trigonometry-formulas",
+    "subject": "Математика",
+    "title": "Тригонометриялық формулалар",
+    "edition": "Нұрали Серікбай · блокнот",
+    "version": "9b111365cc2e",
+    "pages": 7,
+    "ratio": 1.4142857655520176,
+    "bytes": 300204
+  },
+  {
+    "id": "math-logarithm-formulas",
+    "subject": "Математика",
+    "title": "Логарифм формулалары",
+    "edition": "AIDA MATH · Нұрали Серікбай",
+    "version": "8382bdd38076",
+    "pages": 6,
+    "ratio": 0.7070757687338248,
+    "bytes": 289776
+  },
+  {
+    "id": "math-logarithms-guide",
+    "subject": "Математика",
+    "title": "Логарифмдер · толық анықтамалық",
+    "edition": "Нұрали Серікбай",
+    "version": "877477eeb60c",
+    "pages": 3,
+    "ratio": 0.7070347284060552,
+    "bytes": 486929
   }
 ]
